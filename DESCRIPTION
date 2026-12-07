@@ -7,7 +7,7 @@ Author: Alexey Seleznev <selesnow@gmail.com>
 Maintainer: Alexey Seleznev <selesnow@gmail.com>
 Description: Allows get address and port 
 	of the free proxy server, from one of two services
-	<http://gimmeproxy.com/> or <https://getproxylist.com/>. 
+	<https://gimmeproxy.com/docs> or <https://getproxylist.com/>. 
 	And it's easy to redirect your Internet connection through
 	a proxy server.
 Depends: R (>= 3.5.0)
