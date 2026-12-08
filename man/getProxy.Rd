@@ -23,7 +23,7 @@ getProxy( country = NULL, notCountry = NULL,
 You can use getProxy when you needed get data from blocked on you country internet source.
 }
 \references{
-Package use three services \href{http://gimmeproxy.com/}{gimmeproxy}, \href{https://www.proxy-list.download/}{proxy-list.download} and \href{https://getproxylist.com/}{getproxylist}.
+Package use three services \href{https://gimmeproxy.com/docs}{gimmeproxy}, \href{https://www.proxy-list.download/}{proxy-list.download} and \href{https://getproxylist.com/}{getproxylist}.
 }
 \author{
 Alexey Seleznev

@@ -1,7 +1,7 @@
 Package: getProxy
 Type: Package
 Title: Get Free Proxy IP and Port
-Version: 1.14
+Version: 1.14.4
 Date: 2026-12-07
 Authors@R: person("Alexey", "Seleznev", role = c("aut", "cre"), email = "selesnow@gmail.com")
 Description: Allows get address and port 
@@ -12,5 +12,5 @@ Description: Allows get address and port
 Depends: R (>= 3.5.0)
 BugReports: https://github.com/selesnow/getProxy/issues
 Imports: httr, cli
-URL: https://selesnow.github.io/getProxy/
+URL: https://alexey-seleznev.pro/getProxy/
 License: GPL-2
